@@ -1,5 +1,5 @@
-name: r50s12
-# rev: 20261227T075057Z
+name: r50s13
+# rev: 20261227T075526Z
 on: [push, workflow_dispatch]
 jobs:
   probe:
